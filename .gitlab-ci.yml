@@ -5,8 +5,18 @@ test_swag_labs:
   stage: test
   image: python:3.12
   before_script:
+    - apt-get update
+    - apt-get install -y wget unzip
+    - wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+    - apt install -y ./google-chrome-stable_current_amd64.deb
+    - CHROME_VERSION=$(google-chrome --version | awk '{print $3}' | cut -d '.' -f 1)
+    - wget -O /tmp/chromedriver.zip https://storage.googleapis.com/chrome-for-testing-public/$CHROME_VERSION.0.0/linux64/chromedriver-linux64.zip
+    - unzip /tmp/chromedriver.zip -d /usr/local/bin/
+    - mv /usr/local/bin/chromedriver-linux64/chromedriver /usr/local/bin/chromedriver
+    - chmod +x /usr/local/bin/chromedriver
     - pip install --upgrade pip
     - pip install -r requirements.txt
+
   script:
     - pytest ./tests/TestE2E.py -s -v --html=reports/report.html
   artifacts:
