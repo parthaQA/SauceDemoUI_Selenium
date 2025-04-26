@@ -8,9 +8,9 @@ test_swag_labs:
     - pip install --upgrade pip
     - pip install -r requirements.txt
   script:
-    - pytest ./TestE2E.py -s -v --html=reports/report.html
+    - pytest ./tests/TestE2E.py -s -v --html=reports/report.html
   artifacts:
     paths:
       - reports/
-      - log/logfile.log
-    expire_in: 2 weeks
+      - log/
+    expire_in: 1 weeks
