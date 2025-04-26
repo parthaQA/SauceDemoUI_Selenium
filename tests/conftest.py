@@ -1,0 +1,38 @@
+import pytest
+from selenium import webdriver
+from selenium.webdriver.chrome.options import Options
+
+from config.config_helper import saucedemo_url
+from pages.BasePage import BasePage
+from pages.LoginPage import LoginPage
+from utils.common_utils import CommonUtils
+
+
+def pytest_addoption(parser):
+    parser.addoption(
+        "--browserName", action="store", default="chrome"
+    )
+
+@pytest.fixture(scope="function")
+def setup(request):
+    global driver
+    # Initialize ChromeOptions
+    options = Options()
+    # Disable notifications
+    options.add_argument("--disable-notifications")
+    # Disable password checkup
+    prefs = {"credentials_enable_service": False}
+    options.add_experimental_option("prefs", prefs)
+    # Initialize WebDriver with the configured options
+    driver = webdriver.Chrome(options=options)
+    driver.delete_all_cookies()
+    driver.maximize_window()
+    CommonUtils.get_logger().info("launch sauce demo url")
+    driver.get(saucedemo_url.get("url"))
+    assert driver.title == "Swag Labs", "Page title is not as expected"
+    CommonUtils.get_logger().info("navigated to login screen")
+    login_page = LoginPage(driver)
+    request.cls.driver = driver
+    request.cls.login_page = login_page
+    yield driver
+    driver.quit()
