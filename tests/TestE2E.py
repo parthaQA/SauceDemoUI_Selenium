@@ -32,6 +32,7 @@ class TestSauceDemo:
             prices[product_name] = product_page.get_product_price(product_name)
 
         # Step 5: Verify cart count matches number of products added
+        time.sleep(5)
         cart_count = int(product_page.get_cart_count())
         assert cart_count == len(products), f"Expected cart count {len(products)}, but got {cart_count}"
 

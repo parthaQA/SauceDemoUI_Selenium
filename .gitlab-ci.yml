@@ -15,7 +15,8 @@ test_swag_labs:
   script:
     - pytest ./tests/TestE2E.py -s -v --html=reports/report.html
   artifacts:
+    when: always
     paths:
-      - reports/
-      - log/
+      - reports/**
+      - log/**
     expire_in: 1 weeks
