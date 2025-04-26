@@ -1,0 +1,16 @@
+stages:
+  - test
+
+test_swag_labs:
+  stage: test
+  image: python:3.12
+  before_script:
+    - pip install --upgrade pip
+    - pip install -r requirements.txt
+  script:
+    - pytest ./TestE2E.py -s -v --html=reports/report.html
+  artifacts:
+    paths:
+      - reports/
+      - log/logfile.log
+    expire_in: 2 weeks

@@ -8,10 +8,6 @@ from pages.LoginPage import LoginPage
 from utils.common_utils import CommonUtils
 
 
-def pytest_addoption(parser):
-    parser.addoption(
-        "--browserName", action="store", default="chrome"
-    )
 
 @pytest.fixture(scope="function")
 def setup(request):
@@ -20,6 +16,8 @@ def setup(request):
     options = Options()
     # Disable notifications
     options.add_argument("--disable-notifications")
+    options.add_argument("--headless")
+    options.add_argument("--disable-dev-shm-usage")
     # Disable password checkup
     prefs = {"credentials_enable_service": False}
     options.add_experimental_option("prefs", prefs)
