@@ -15,6 +15,7 @@ def setup(request):
     # Initialize ChromeOptions
     options = Options()
     options.add_argument("--disable-notifications")
+    options.add_argument("--incognito")
     options.add_argument("--headless")  # Run in headless mode for CI
     options.add_argument("--disable-dev-shm-usage")
     options.add_argument("--no-sandbox")  # Required for running in Docker
@@ -22,9 +23,10 @@ def setup(request):
     prefs = {"credentials_enable_service": False}
     options.add_experimental_option("prefs", prefs)
     # Initialize WebDriver with the configured options
+    # driver = webdriver.Chrome(options=options)
     driver = webdriver.Remote("http://selenium__standalone-chrome:4444/wd/hub",options=options)
     driver.delete_all_cookies()
-    driver.set_window_size(1920, 1080)
+    driver.maximize_window()
     CommonUtils.get_logger().info("launch sauce demo url")
     driver.get(saucedemo_url.get("url"))
     assert driver.title == "Swag Labs", "Page title is not as expected"
