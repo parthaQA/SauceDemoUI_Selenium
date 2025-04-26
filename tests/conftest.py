@@ -22,7 +22,7 @@ def setup(request):
     prefs = {"credentials_enable_service": False}
     options.add_experimental_option("prefs", prefs)
     # Initialize WebDriver with the configured options
-    driver = webdriver.Remote("http://selenium__standalone-chrome:4444/wb/hub",options=options)
+    driver = webdriver.Remote("http://selenium__standalone-chrome:4444/wd/hub",options=options)
     driver.delete_all_cookies()
     driver.maximize_window()
     CommonUtils.get_logger().info("launch sauce demo url")
