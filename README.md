@@ -1,93 +1,226 @@
-# SwagLabs
+Prerequisites : 
+Below setup is done in windows machine
+Need to install python 3.12 and set the path in environment variables
+Create a virtual environment for python project
+python -m venv myenv
+To activate the virtual environment, you'll need to run a separate command:
+Linux/macOS: source myenv/bin/activate 
+Windows: myenv\Scripts\activate.bat
+
+Install all dependencies from requirements.txt file
+
+1. BasePage.py​
+Purpose: This is a base class for page object models in Selenium tests.
+
+
+Functions:
+
+
+Provides common utility methods like click_element, send_keys_to_element, wait_for_visibility, scroll_to_element, etc.
+
+
+Handles waiting, finding elements, clickability checks, and scrolling.
+
+
+Why Important: Prevents duplication of code across multiple page classes. All other page classes inherit from this.
+LoginPage.py​
+Purpose: Represents the Login Page.
+
+
+Functions:
+
+
+Login to the application with credentials.
+
+
+Validate login success.
+
+
+Fetch error messages for failed login attempts.
+
+
+Why Important: Central entry point to begin user flows.
+
+ProductPage.py
+Purpose: Represents the Products Listing Page.
+
+
+Functions:
+
+
+Add products to cart by name.
+
+
+Fetch product price.
+
+
+Navigate to the cart.
+
+
+Why Important: Allows interacting with products and preparing the cart for checkout.
+
+CartPage.py​
+Purpose: Represents the Cart Page in the application.
+
+
+Functions:
+
+
+verify_cart_page() - Checks if cart page is loaded.
+
+
+added_items_showing_in_cart() - Fetches cart item names.
+
+
+click_checkout_button() - Proceeds to the checkout page.
+
+
+Why Important: Helps verify items added to cart and proceed to checkout.
+
+
+CheckoutPage.py​
+Purpose: Represents the Checkout Pages (Information, Overview, Complete).
+
+
+Functions:
+
+
+Fill in user information (first name, last name, postal code).
+
+
+Validate checkout overview page, subtotal, tax, and final total.
+
+
+Finish checkout and verify success.
+
+
+Why Important: Simulates and validates the end-to-end checkout process.
+config_helper.py​
+Purpose: Stores configuration data.
+
+
+Content:
+
+
+Contains the URL for the application (https://www.saucedemo.com/).
+
+
+Why Important: Centralizes configurations to make them easily manageable.
 
 
 
-## Getting started
+conftest.py
+Purpose: Setup file for pytest.
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+Functions:
 
-## Add your files
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+Defines a fixture setup() that initializes the Selenium WebDriver (headless Chrome) for tests.
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/test544717/SwagLabs.git
-git branch -M main
-git push -uf origin main
-```
 
-## Integrate with your tools
+Opens the website and verifies the page title.
 
-- [ ] [Set up project integrations](https://gitlab.com/test544717/SwagLabs/-/settings/integrations)
 
-## Collaborate with your team
+Makes driver and login_page available to test classes.
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
 
-## Test and Deploy
+Why Important: Automatically runs before each test, ensuring consistent environment setup.
 
-Use the built-in continuous integration in GitLab.
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
 
-***
+TestE2E.py​
+Purpose: Main test cases.
 
-# Editing this README
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+Contains two tests:
 
-## Suggestions for a good README
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+test_e2e_order_flow: Full end-to-end test: login → add products → verify cart → checkout → validate price → complete order.
 
-## Name
-Choose a self-explaining name for your project.
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+test_verify_error_message_for_locked_out_user: Checks the error handling when a locked user tries to login.
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+Why Important: Automates business critical user scenarios.
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+ common_utils.py​
+Purpose: Utility class for common functions.
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+Functions:
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+get_logger(): Provides a logger for creating log files.
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+extract_price(price_text): Extracts price as a float from strings like $29.99.
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
 
-## License
-For open source projects, say how it is licensed.
+Why Important: Supports clean code practices and enhances test logging and price validation.
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+
+ requirements.txt
+requirements.txt file is used in Python projects to list all the dependencies (external libraries or packages) that the project needs to run properly. It makes it easy for others (or automated systems) to install all the required packages by running a single command.
+pip install -r requirements.txt
+Package
+Purpose
+selenium
+Automates browsers. Used for tasks like web testing and scraping.
+pytest
+A powerful testing framework for writing and running tests.
+pytest-html
+A plugin for pytest to generate detailed test reports in HTML format.
+setuptools
+A library to build and distribute Python packages. It’s needed to package and install projects.
+
+ .gitlab-ci.yml
+
+It’s the configuration file for GitLab CI/CD — GitLab’s automation system.
+ It defines what to do and how to do it when you push code to your GitLab repository — like testing, building, or deploying automatically.
+The file is written in YAML format.
+.gitlab-ci.yml is automating the following:
+Set up a Python 3.12 environment.
+
+
+Start a Chrome browser using Selenium.
+
+
+Install your Python project dependencies.
+
+
+Run end-to-end (E2E) Selenium tests.
+
+
+Save test reports and logs for later viewing.
+
+
+
+
+
+Command to run test cases:
+In local machine : 
+
+Comment the line  driver = webdriver.Remote("http://selenium__standalone-chrome:4444/wd/hub",options=options)
+
+Uncomment the line driver = webdriver.Chrome(options=options)
+pytest ./tests/TestE2E.py -s -v --html=reports/report.html
+
+
+
+In Gitlab pipeline:
+Uncomment the line  driver = webdriver.Remote("http://selenium__standalone-chrome:4444/wd/hub",options=options)
+Comment the line driver = webdriver.Chrome(options=options)
+
+
+Overall:
+This entire codebase is a Pytest-based Selenium framework for e2e testing of the Saucedemo application:
+It uses Page Object Model (POM) to organize code cleanly.
+It is built to run in Gitlab CI/CD pipelines 
+It verifies not just page loading but also critical business logic validations like cart count, total price, and order success.
+
+
+
+
+
+
