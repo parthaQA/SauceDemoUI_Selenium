@@ -78,7 +78,7 @@ click_checkout_button() - Proceeds to the checkout page.
 Why Important: Helps verify items added to cart and proceed to checkout.
 
 
-CheckoutPage.py​
+CheckoutPage.py
 Purpose: Represents the Checkout Pages (Information, Overview, Complete).
 
 
@@ -95,7 +95,7 @@ Finish checkout and verify success.
 
 
 Why Important: Simulates and validates the end-to-end checkout process.
-config_helper.py​
+config_helper.py
 Purpose: Stores configuration data.
 
 
@@ -129,7 +129,7 @@ Why Important: Automatically runs before each test, ensuring consistent environm
 
 
 
-TestE2E.py​
+TestE2E.py
 Purpose: Main test cases.
 
 
@@ -144,7 +144,7 @@ test_verify_error_message_for_locked_out_user: Checks the error handling when a 
 
 Why Important: Automates business critical user scenarios.
 
- common_utils.py​
+ common_utils.py
 Purpose: Utility class for common functions.
 
 
@@ -160,7 +160,8 @@ extract_price(price_text): Extracts price as a float from strings like $29.99.
 Why Important: Supports clean code practices and enhances test logging and price validation.
 
 
- requirements.txt
+requirements.txt
+
 requirements.txt file is used in Python projects to list all the dependencies (external libraries or packages) that the project needs to run properly. It makes it easy for others (or automated systems) to install all the required packages by running a single command.
 pip install -r requirements.txt
 Package

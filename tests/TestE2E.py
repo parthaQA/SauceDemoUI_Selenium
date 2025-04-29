@@ -27,7 +27,6 @@ class TestSauceDemo:
         products = [product1, product2]
         prices = {}
         for product_name in products:
-            time.sleep(5)
             product_page.add_to_cart_by_product_name(product_name)
             prices[product_name] = product_page.get_product_price(product_name)
 

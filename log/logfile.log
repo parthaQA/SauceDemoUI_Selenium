@@ -1,0 +1,84 @@
+2025-04-29 14:29:06,225 :INFO : setup : launch sauce demo url
+2025-04-29 14:29:07,756 :INFO : setup : navigated to login screen
+2025-04-29 14:29:07,756 :INFO : setup : navigated to login screen
+2025-04-29 14:29:37,969 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
+2025-04-29 14:29:40,389 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:29:40,389 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:29:45,130 :INFO : setup : launch sauce demo url
+2025-04-29 14:29:45,130 :INFO : setup : launch sauce demo url
+2025-04-29 14:29:45,130 :INFO : setup : launch sauce demo url
+2025-04-29 14:29:46,283 :INFO : setup : navigated to login screen
+2025-04-29 14:29:46,283 :INFO : setup : navigated to login screen
+2025-04-29 14:29:46,283 :INFO : setup : navigated to login screen
+2025-04-29 14:29:46,283 :INFO : setup : navigated to login screen
+2025-04-29 14:29:49,074 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.
+2025-04-29 14:30:14,746 :INFO : setup : launch sauce demo url
+2025-04-29 14:30:15,849 :INFO : setup : navigated to login screen
+2025-04-29 14:30:15,849 :INFO : setup : navigated to login screen
+2025-04-29 14:30:45,640 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
+2025-04-29 14:30:48,053 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:30:48,053 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:30:52,640 :INFO : setup : launch sauce demo url
+2025-04-29 14:30:52,640 :INFO : setup : launch sauce demo url
+2025-04-29 14:30:52,640 :INFO : setup : launch sauce demo url
+2025-04-29 14:30:53,649 :INFO : setup : navigated to login screen
+2025-04-29 14:30:53,649 :INFO : setup : navigated to login screen
+2025-04-29 14:30:53,649 :INFO : setup : navigated to login screen
+2025-04-29 14:30:53,649 :INFO : setup : navigated to login screen
+2025-04-29 14:30:56,234 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.
+2025-04-29 14:31:07,836 :INFO : setup : launch sauce demo url
+2025-04-29 14:31:08,833 :INFO : setup : navigated to login screen
+2025-04-29 14:31:08,833 :INFO : setup : navigated to login screen
+2025-04-29 14:31:38,752 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
+2025-04-29 14:31:41,151 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:31:41,151 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:31:45,628 :INFO : setup : launch sauce demo url
+2025-04-29 14:31:45,628 :INFO : setup : launch sauce demo url
+2025-04-29 14:31:45,628 :INFO : setup : launch sauce demo url
+2025-04-29 14:31:46,749 :INFO : setup : navigated to login screen
+2025-04-29 14:31:46,749 :INFO : setup : navigated to login screen
+2025-04-29 14:31:46,749 :INFO : setup : navigated to login screen
+2025-04-29 14:31:46,749 :INFO : setup : navigated to login screen
+2025-04-29 14:31:49,734 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.
+2025-04-29 14:32:00,867 :INFO : setup : launch sauce demo url
+2025-04-29 14:32:02,167 :INFO : setup : navigated to login screen
+2025-04-29 14:32:02,167 :INFO : setup : navigated to login screen
+2025-04-29 14:32:32,154 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
+2025-04-29 14:32:34,582 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:32:34,582 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:32:39,033 :INFO : setup : launch sauce demo url
+2025-04-29 14:32:39,033 :INFO : setup : launch sauce demo url
+2025-04-29 14:32:39,033 :INFO : setup : launch sauce demo url
+2025-04-29 14:32:40,396 :INFO : setup : navigated to login screen
+2025-04-29 14:32:40,396 :INFO : setup : navigated to login screen
+2025-04-29 14:32:40,396 :INFO : setup : navigated to login screen
+2025-04-29 14:32:40,396 :INFO : setup : navigated to login screen
+2025-04-29 14:32:43,042 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.
+2025-04-29 14:33:14,526 :INFO : setup : launch sauce demo url
+2025-04-29 14:33:15,641 :INFO : setup : navigated to login screen
+2025-04-29 14:33:15,641 :INFO : setup : navigated to login screen
+2025-04-29 14:33:44,675 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
+2025-04-29 14:33:47,083 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:33:47,083 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:33:51,496 :INFO : setup : launch sauce demo url
+2025-04-29 14:33:51,496 :INFO : setup : launch sauce demo url
+2025-04-29 14:33:51,496 :INFO : setup : launch sauce demo url
+2025-04-29 14:33:52,762 :INFO : setup : navigated to login screen
+2025-04-29 14:33:52,762 :INFO : setup : navigated to login screen
+2025-04-29 14:33:52,762 :INFO : setup : navigated to login screen
+2025-04-29 14:33:52,762 :INFO : setup : navigated to login screen
+2025-04-29 14:33:55,363 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.
+2025-04-29 14:34:12,493 :INFO : setup : launch sauce demo url
+2025-04-29 14:34:13,563 :INFO : setup : navigated to login screen
+2025-04-29 14:34:13,563 :INFO : setup : navigated to login screen
+2025-04-29 14:34:43,109 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
+2025-04-29 14:34:45,520 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:34:45,520 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
+2025-04-29 14:34:50,002 :INFO : setup : launch sauce demo url
+2025-04-29 14:34:50,002 :INFO : setup : launch sauce demo url
+2025-04-29 14:34:50,002 :INFO : setup : launch sauce demo url
+2025-04-29 14:34:51,236 :INFO : setup : navigated to login screen
+2025-04-29 14:34:51,236 :INFO : setup : navigated to login screen
+2025-04-29 14:34:51,236 :INFO : setup : navigated to login screen
+2025-04-29 14:34:51,236 :INFO : setup : navigated to login screen
+2025-04-29 14:34:54,011 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.

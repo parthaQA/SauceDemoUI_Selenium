@@ -1,3 +1,5 @@
+import time
+
 from selenium.webdriver.common.by import By
 
 from pages.BasePage import BasePage
@@ -20,6 +22,8 @@ class ProductPage(BasePage):
         return element.is_displayed()
 
     def add_to_cart_by_product_name(self, product_name):
+        """Add product to cart by product name."""
+        time.sleep(3)
         product_add_to_cart = (By.XPATH, "//div[text()='"+product_name+"']/ancestor::div[contains(@class, 'inventory_item')]//button")
         self.click_element(product_add_to_cart)
 
