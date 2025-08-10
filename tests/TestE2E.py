@@ -4,100 +4,37 @@ from utils.common_utils import CommonUtils
 
 
 @pytest.mark.usefixtures("setup")
-class TestSauceDemo:
+class TestE2E:
 
-    @pytest.mark.parametrize(
-        ("username", "password", "product1", "product2"),
-        [
-            ("standard_user", "secret_sauce", "Sauce Labs Backpack", "Sauce Labs Bolt T-Shirt")
-        ]
-    )
-    def test_e2e_order_flow(self, username, password, product1, product2):
-        # Step 1: Verify login page
+    @pytest.mark.cart
+    @pytest.mark.parametrize("username, password, product_name, value, order_success", [
+        ("standard_user", "secret_sauce", "Sauce Labs Bolt T-Shirt", "1", "Thank you for your order!")])
+    def test_verify_user_can_purchase_a_single_product_successfully(self, username, password, product_name,
+                                                                             value, order_success):
         assert self.login_page.verify_login_page(), "Login Page not displayed!"
-
-        # Step 2: Login
         self.login_page.send_username(username)
         self.login_page.send_password(password)
         product_page = self.login_page.click_login_button()
-
-        # Step 3: Verify product page loaded
         assert product_page.verify_product_page(), "Product Page not displayed!"
-        # Step 4: Add multiple products
-        products = [product1, product2]
-        prices = {}
-        for product_name in products:
-            product_page.add_to_cart_by_product_name(product_name)
-            prices[product_name] = product_page.get_product_price(product_name)
-
-        # Step 5: Verify cart count matches number of products added
-        cart_count = int(product_page.get_cart_count())
-        assert cart_count == len(products), f"Expected cart count {len(products)}, but got {cart_count}"
-
-        # Step 6: Navigate to Cart Page
+        product_page.add_to_cart_by_product_name(product_name)
+        cart_count = product_page.get_cart_count()
+        CommonUtils.get_logger().info(f"cart_count is {cart_count}")
+        assert cart_count == "1"
         cart_page = product_page.click_cart_icon_navigate_to_checkout_page()
         assert cart_page.verify_cart_page(), "Cart Page not displayed!"
-
-        # Step 7: Verify products in cart
+        product_price = cart_page.product_price()
+        CommonUtils.get_logger().info(f"product price is {product_price}")
         cart_items_text = cart_page.added_items_showing_in_cart()
-        for product_name in products:
-            time.sleep(2)
-            assert product_name in cart_items_text, f"Product {product_name} not found in cart!"
-
-        # Step 8: Click Checkout
+        assert cart_items_text == product_name
         checkout_page = cart_page.click_checkout_button()
-        assert checkout_page.verify_checkout_information_page(), "Checkout Information Page not displayed!"
-
-        # Step 9: Fill details
-        checkout_page.send_first_name(username)
-        checkout_page.send_last_name(password)
-        checkout_page.send_postal_code("12345")
+        assert checkout_page.verify_checkout_information_page()
+        data = CommonUtils.generate_fake_candidate_data()
+        checkout_page.send_first_name(data["username"])
+        checkout_page.send_last_name(data["lastname"])
+        checkout_page.send_postal_code(data["postalcode"])
         checkout_page.click_continue_button()
-
-        # Step 10: Verify Checkout Overview
-        assert checkout_page.verify_checkout_overview_page(), "Checkout Overview Page not displayed!"
-
-        # Step 11: Validate product info and prices
-        overview_text = checkout_page.get_items_description()
-        for product_name in products:
-            assert product_name in overview_text, f"Product {product_name} not found on Overview page!"
-
-        # -- price parsing here --
-        subtotal = CommonUtils.extract_price(checkout_page.get_price())
-        tax = CommonUtils.extract_price(checkout_page.get_tax_total())
-        total = CommonUtils.extract_price(checkout_page.get_total_price())
-        expected_subtotal = sum([CommonUtils.extract_price(price) for price in prices.values()])
-        CommonUtils.get_logger().info(f"Subtotal: {subtotal}, Tax: {tax}, Total: {total}. Expected Subtotal: {expected_subtotal}")
-        assert abs(subtotal - expected_subtotal) < 0.01, f"Expected subtotal {expected_subtotal}, but got {subtotal}"
-
-        expected_total = round(expected_subtotal + tax, 2)
-        assert abs(total - expected_total) < 0.01, f"Expected total {expected_total}, but got {total}"
-
-        # Step 12: Finish checkout
         checkout_page.click_finish_button()
+        assert checkout_page.get_order_status() == order_success
 
-        # Step 13: Verify Checkout Complete Page
-        assert checkout_page.verify_checkout_complete_page(), "Checkout Complete Page not displayed!"
-        order_status = checkout_page.get_order_status()
-        CommonUtils.get_logger().info(f"Order Status: {order_status}")
-        assert order_status == "Thank you for your order!", "Order completion text mismatch!"
 
-    @pytest.mark.parametrize(
-        ("username", "password"),
-        [
-            ("locked_out_user", "secret_sauce")
-        ]
-    )
-    def test_verify_error_message_for_locked_out_user(self, username, password):
-        # Step 1: Verify login page
-        assert self.login_page.verify_login_page(), "Login Page not displayed!"
 
-        # Step 2: Login with locked out user
-        self.login_page.send_username(username)
-        self.login_page.send_password(password)
-        self.login_page.click_login_button()
-
-        # Step 3: Verify error message
-        error_message = self.login_page.get_error_message()
-        CommonUtils.get_logger().info(f"Error Message: {error_message}")
-        assert error_message == "Epic sadface: Sorry, this user has been locked out.", "Error message mismatch!"

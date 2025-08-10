@@ -1,6 +1,7 @@
 import inspect
 import logging
 from pathlib import Path
+from faker.proxy import Faker
 
 class CommonUtils:
     ROOT_DIR = Path(__file__).parent.parent
@@ -23,3 +24,14 @@ class CommonUtils:
         import re
         match = re.search(r"(\d+\.\d+)", price_text)
         return float(match.group(1)) if match else 0.0
+
+    @staticmethod
+    def generate_fake_candidate_data():
+        faker = Faker()
+        candidate_data = {
+            "username": faker.first_name(),
+            "lastname": faker.last_name(),
+            "password": faker.password(),
+            "postalcode": faker.postalcode()
+        }
+        return candidate_data

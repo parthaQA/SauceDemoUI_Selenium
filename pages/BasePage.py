@@ -43,7 +43,6 @@ class BasePage:
 
     def get_text_from_element(self, *value: tuple):
         """Get text from an element."""
-        time.sleep(2)
         element = self.wait_for_visibility(*value)
         return element.text
 

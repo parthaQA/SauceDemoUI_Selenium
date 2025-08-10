@@ -1,84 +1,270 @@
-2025-04-29 14:29:06,225 :INFO : setup : launch sauce demo url
-2025-04-29 14:29:07,756 :INFO : setup : navigated to login screen
-2025-04-29 14:29:07,756 :INFO : setup : navigated to login screen
-2025-04-29 14:29:37,969 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
-2025-04-29 14:29:40,389 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:29:40,389 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:29:45,130 :INFO : setup : launch sauce demo url
-2025-04-29 14:29:45,130 :INFO : setup : launch sauce demo url
-2025-04-29 14:29:45,130 :INFO : setup : launch sauce demo url
-2025-04-29 14:29:46,283 :INFO : setup : navigated to login screen
-2025-04-29 14:29:46,283 :INFO : setup : navigated to login screen
-2025-04-29 14:29:46,283 :INFO : setup : navigated to login screen
-2025-04-29 14:29:46,283 :INFO : setup : navigated to login screen
-2025-04-29 14:29:49,074 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.
-2025-04-29 14:30:14,746 :INFO : setup : launch sauce demo url
-2025-04-29 14:30:15,849 :INFO : setup : navigated to login screen
-2025-04-29 14:30:15,849 :INFO : setup : navigated to login screen
-2025-04-29 14:30:45,640 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
-2025-04-29 14:30:48,053 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:30:48,053 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:30:52,640 :INFO : setup : launch sauce demo url
-2025-04-29 14:30:52,640 :INFO : setup : launch sauce demo url
-2025-04-29 14:30:52,640 :INFO : setup : launch sauce demo url
-2025-04-29 14:30:53,649 :INFO : setup : navigated to login screen
-2025-04-29 14:30:53,649 :INFO : setup : navigated to login screen
-2025-04-29 14:30:53,649 :INFO : setup : navigated to login screen
-2025-04-29 14:30:53,649 :INFO : setup : navigated to login screen
-2025-04-29 14:30:56,234 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.
-2025-04-29 14:31:07,836 :INFO : setup : launch sauce demo url
-2025-04-29 14:31:08,833 :INFO : setup : navigated to login screen
-2025-04-29 14:31:08,833 :INFO : setup : navigated to login screen
-2025-04-29 14:31:38,752 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
-2025-04-29 14:31:41,151 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:31:41,151 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:31:45,628 :INFO : setup : launch sauce demo url
-2025-04-29 14:31:45,628 :INFO : setup : launch sauce demo url
-2025-04-29 14:31:45,628 :INFO : setup : launch sauce demo url
-2025-04-29 14:31:46,749 :INFO : setup : navigated to login screen
-2025-04-29 14:31:46,749 :INFO : setup : navigated to login screen
-2025-04-29 14:31:46,749 :INFO : setup : navigated to login screen
-2025-04-29 14:31:46,749 :INFO : setup : navigated to login screen
-2025-04-29 14:31:49,734 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.
-2025-04-29 14:32:00,867 :INFO : setup : launch sauce demo url
-2025-04-29 14:32:02,167 :INFO : setup : navigated to login screen
-2025-04-29 14:32:02,167 :INFO : setup : navigated to login screen
-2025-04-29 14:32:32,154 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
-2025-04-29 14:32:34,582 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:32:34,582 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:32:39,033 :INFO : setup : launch sauce demo url
-2025-04-29 14:32:39,033 :INFO : setup : launch sauce demo url
-2025-04-29 14:32:39,033 :INFO : setup : launch sauce demo url
-2025-04-29 14:32:40,396 :INFO : setup : navigated to login screen
-2025-04-29 14:32:40,396 :INFO : setup : navigated to login screen
-2025-04-29 14:32:40,396 :INFO : setup : navigated to login screen
-2025-04-29 14:32:40,396 :INFO : setup : navigated to login screen
-2025-04-29 14:32:43,042 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.
-2025-04-29 14:33:14,526 :INFO : setup : launch sauce demo url
-2025-04-29 14:33:15,641 :INFO : setup : navigated to login screen
-2025-04-29 14:33:15,641 :INFO : setup : navigated to login screen
-2025-04-29 14:33:44,675 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
-2025-04-29 14:33:47,083 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:33:47,083 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:33:51,496 :INFO : setup : launch sauce demo url
-2025-04-29 14:33:51,496 :INFO : setup : launch sauce demo url
-2025-04-29 14:33:51,496 :INFO : setup : launch sauce demo url
-2025-04-29 14:33:52,762 :INFO : setup : navigated to login screen
-2025-04-29 14:33:52,762 :INFO : setup : navigated to login screen
-2025-04-29 14:33:52,762 :INFO : setup : navigated to login screen
-2025-04-29 14:33:52,762 :INFO : setup : navigated to login screen
-2025-04-29 14:33:55,363 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.
-2025-04-29 14:34:12,493 :INFO : setup : launch sauce demo url
-2025-04-29 14:34:13,563 :INFO : setup : navigated to login screen
-2025-04-29 14:34:13,563 :INFO : setup : navigated to login screen
-2025-04-29 14:34:43,109 :INFO : test_e2e_order_flow : Subtotal: 45.98, Tax: 3.68, Total: 49.66. Expected Subtotal: 45.98
-2025-04-29 14:34:45,520 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:34:45,520 :INFO : test_e2e_order_flow : Order Status: Thank you for your order!
-2025-04-29 14:34:50,002 :INFO : setup : launch sauce demo url
-2025-04-29 14:34:50,002 :INFO : setup : launch sauce demo url
-2025-04-29 14:34:50,002 :INFO : setup : launch sauce demo url
-2025-04-29 14:34:51,236 :INFO : setup : navigated to login screen
-2025-04-29 14:34:51,236 :INFO : setup : navigated to login screen
-2025-04-29 14:34:51,236 :INFO : setup : navigated to login screen
-2025-04-29 14:34:51,236 :INFO : setup : navigated to login screen
-2025-04-29 14:34:54,011 :INFO : test_verify_error_message_for_locked_out_user : Error Message: Epic sadface: Sorry, this user has been locked out.
+2025-08-10 17:02:56,963 :INFO : setup : launch sauce demo url
+2025-08-10 17:02:57,930 :INFO : setup : navigated to login screen
+2025-08-10 17:02:57,930 :INFO : setup : navigated to login screen
+2025-08-10 17:03:02,482 :INFO : test_added_product_is_showing_in_cart_details_page : cart_count is 1
+2025-08-10 17:03:06,321 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:06,321 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:06,321 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:07,098 :INFO : setup : navigated to login screen
+2025-08-10 17:03:07,098 :INFO : setup : navigated to login screen
+2025-08-10 17:03:07,098 :INFO : setup : navigated to login screen
+2025-08-10 17:03:07,098 :INFO : setup : navigated to login screen
+2025-08-10 17:03:11,615 :INFO : test_verify_user_can_continue_shopping_from_cart_details_page : cart_count is 1
+2025-08-10 17:03:15,568 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:15,568 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:15,568 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:15,568 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:15,568 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:16,403 :INFO : setup : navigated to login screen
+2025-08-10 17:03:16,403 :INFO : setup : navigated to login screen
+2025-08-10 17:03:16,403 :INFO : setup : navigated to login screen
+2025-08-10 17:03:16,403 :INFO : setup : navigated to login screen
+2025-08-10 17:03:16,403 :INFO : setup : navigated to login screen
+2025-08-10 17:03:16,403 :INFO : setup : navigated to login screen
+2025-08-10 17:03:20,970 :INFO : test_verify_user_can_navigate_checkout_page_from_cart_details_page : cart_count is 1
+2025-08-10 17:03:24,930 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:24,930 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:24,930 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:24,930 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:24,930 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:24,930 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:24,930 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:25,877 :INFO : setup : navigated to login screen
+2025-08-10 17:03:25,877 :INFO : setup : navigated to login screen
+2025-08-10 17:03:25,877 :INFO : setup : navigated to login screen
+2025-08-10 17:03:25,877 :INFO : setup : navigated to login screen
+2025-08-10 17:03:25,877 :INFO : setup : navigated to login screen
+2025-08-10 17:03:25,877 :INFO : setup : navigated to login screen
+2025-08-10 17:03:25,877 :INFO : setup : navigated to login screen
+2025-08-10 17:03:25,877 :INFO : setup : navigated to login screen
+2025-08-10 17:03:30,439 :INFO : test_verify_user_can_enter_details_and_click_on_continue_button : cart_count is 1
+2025-08-10 17:03:34,665 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:34,665 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:34,665 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:34,665 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:34,665 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:34,665 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:34,665 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:34,665 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:34,665 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:35,629 :INFO : setup : navigated to login screen
+2025-08-10 17:03:35,629 :INFO : setup : navigated to login screen
+2025-08-10 17:03:35,629 :INFO : setup : navigated to login screen
+2025-08-10 17:03:35,629 :INFO : setup : navigated to login screen
+2025-08-10 17:03:35,629 :INFO : setup : navigated to login screen
+2025-08-10 17:03:35,629 :INFO : setup : navigated to login screen
+2025-08-10 17:03:35,629 :INFO : setup : navigated to login screen
+2025-08-10 17:03:35,629 :INFO : setup : navigated to login screen
+2025-08-10 17:03:35,629 :INFO : setup : navigated to login screen
+2025-08-10 17:03:35,629 :INFO : setup : navigated to login screen
+2025-08-10 17:03:40,154 :INFO : test_verify_error_when_user_clicks_on_continue_button_without_entering_details : cart_count is 1
+2025-08-10 17:03:44,167 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:44,167 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:44,167 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:44,167 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:44,167 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:44,167 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:44,167 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:44,167 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:44,167 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:44,167 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:44,167 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:44,923 :INFO : setup : navigated to login screen
+2025-08-10 17:03:49,452 :INFO : test_verify_product_details_at_checkout_overview_page : cart_count is 1
+2025-08-10 17:03:49,568 :INFO : test_verify_product_details_at_checkout_overview_page : product price is $15.99
+2025-08-10 17:03:49,568 :INFO : test_verify_product_details_at_checkout_overview_page : product price is $15.99
+2025-08-10 17:03:49,975 :INFO : test_verify_product_details_at_checkout_overview_page : product price from checkout overview page is $15.99
+2025-08-10 17:03:49,975 :INFO : test_verify_product_details_at_checkout_overview_page : product price from checkout overview page is $15.99
+2025-08-10 17:03:49,975 :INFO : test_verify_product_details_at_checkout_overview_page : product price from checkout overview page is $15.99
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:53,700 :INFO : setup : launch sauce demo url
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:03:55,484 :INFO : setup : navigated to login screen
+2025-08-10 17:04:00,005 :INFO : test_verify_user_can_cancel_transactions_from_checkout_overview_page : cart_count is 1
+2025-08-10 17:04:00,129 :INFO : test_verify_user_can_cancel_transactions_from_checkout_overview_page : product price is $15.99
+2025-08-10 17:04:00,129 :INFO : test_verify_user_can_cancel_transactions_from_checkout_overview_page : product price is $15.99
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:04,342 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:06,035 :INFO : setup : navigated to login screen
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:10,145 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:11,952 :INFO : setup : navigated to login screen
+2025-08-10 17:04:12,307 :INFO : test_verify_invalid_login : Error Message: Epic sadface: Username and password do not match any user in this service
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,002 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:16,758 :INFO : setup : navigated to login screen
+2025-08-10 17:04:21,281 :INFO : test_verify_user_can_add_a_product_to_cart : cart_count is 1
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:24,973 :INFO : setup : launch sauce demo url
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:25,946 :INFO : setup : navigated to login screen
+2025-08-10 17:04:30,487 :INFO : test_verify_user_can_remove_a_product_from_cart : cart_count is 1

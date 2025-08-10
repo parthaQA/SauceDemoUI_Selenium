@@ -1,3 +1,5 @@
+import re
+
 from pages.BasePage import BasePage
 from selenium.webdriver.common.by import By
 
@@ -17,6 +19,9 @@ class CheckoutPage(BasePage):
     total_price = (By.CLASS_NAME, "summary_total_label")
     finish_button = (By.ID, "finish")
     order_status = (By.CLASS_NAME, "complete-header")
+    error_msg = (By.XPATH, "//*[text()='Error: First Name is required']")
+    item_name = (By.CLASS_NAME, "inventory_item_name")
+    cancel_button = (By.XPATH, "//button[text()='Cancel']")
 
     def __init__(self, driver):
         super().__init__(driver)
@@ -43,13 +48,20 @@ class CheckoutPage(BasePage):
         """Click on continue button."""
         self.click_element(self.continue_button)
 
+    def get_item_name(self):
+        return self.get_text_from_element(self.item_name)
+
     def get_items_description(self):
         """Get items description."""
         return self.get_text_from_element(self.items_description)
 
     def get_price(self):
         """Get price."""
-        return self.get_text_from_element(self.price)
+        txt = self.get_text_from_element(self.price)
+        match = re.search(r"\$\d+\.\d+", txt)
+        if match:
+            total = match.group()
+            return total
 
     def get_tax_total(self):
         """Get tax total."""
@@ -76,4 +88,13 @@ class CheckoutPage(BasePage):
     def get_order_status(self):
         """Get order status."""
         return self.get_text_from_element(self.order_status)
+
+    def get_error_message(self):
+        element = self.wait_for_visibility(self.error_msg)
+        return element.is_displayed()
+
+    def click_on_cancel_button(self):
+        self.click_element(self.cancel_button)
+
+
 
