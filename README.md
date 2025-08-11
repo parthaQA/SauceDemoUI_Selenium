@@ -36,9 +36,10 @@
 
 #### **How to Run the Project**
 1. **Run Tests**:
-   - Use `pytest` to execute the test suite:
+   - Use `pytest` to execute all the tests:
      ```bash
-     pytest ./tests/TestE2E.py -s -v --html=./reports/report.html
+     cd tests
+     pytest  -s -v --html=./reports/report.html
      ```
 
 #### **Logs and Reports**
